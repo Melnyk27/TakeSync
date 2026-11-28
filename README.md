@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.jpg" alt="TakeSync" width="720"></p>
+
 # TakeSync
 
 **Multicam sync by sound — no timecode, no slate, no clapping.**
@@ -8,9 +10,29 @@ Free. Every feature, no ads, no account. Works offline.
 
 **[⬇ Download the latest version](https://github.com/Melnyk27/TakeSync/releases/latest)** · [Website](https://takesync.uk) · [Changelog](CHANGELOG.md) · [Install guide](INSTALL.md)
 
+<p align="center"><img src="docs/demo.gif" alt="TakeSync demo" width="720"></p>
+
 > This repository hosts releases, release notes and documentation only. The source code is not public.
 
 ---
+
+## Video
+
+**36-second overview**
+
+https://github.com/user-attachments/assets/71b4e188-e7a5-4fd3-82b8-45617fcfb941
+
+**Step-by-step tutorial (2½ min)**
+
+https://github.com/user-attachments/assets/a44636d8-412d-4975-a158-ba44f8f8c873
+
+## Screenshots
+
+| Drop every card in | Fast analysis |
+|---|---|
+| ![Drop folders](docs/1-drop.jpg) | ![Analysis](docs/2-analysis.jpg) |
+| **Every clip in the order it was shot** | **Straight to your editor** |
+| ![Timeline](docs/3-timeline.jpg) | ![Export](docs/4-export.jpg) |
 
 ## What it does
 
