@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 — 2026-12-15
+- Windows version (Windows 10/11, 64-bit).
+- 7-day free trial, then a license: $5/month, $36/year or $99 one-time for version 1.x.
+- Invite friends (referral link with bonus license time) and Report a problem buttons in the header.
+- Updated EULA.
+
 ## 1.1.6 — 2026-11-24
 - Enter a free license key in **Settings → License** (free key available on the website).
 - App version shown at the bottom of Settings.

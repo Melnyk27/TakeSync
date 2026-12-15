@@ -6,7 +6,7 @@
 
 TakeSync lines up every camera, recorder and lav mic by their audio and hands a synced timeline to **Adobe Premiere Pro**, **Final Cut Pro** or **DaVinci Resolve**.
 
-Free. Every feature, no ads, no account. Works offline.
+For Mac and Windows. 7-day free trial with every feature, then a license from $3/month ([pricing](https://takesync.uk/#pricing)). Works offline.
 
 **[⬇ Download the latest version](https://github.com/Melnyk27/TakeSync/releases/latest)** · [Website](https://takesync.uk) · [Changelog](CHANGELOG.md) · [Install guide](INSTALL.md)
 
@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/a44636d8-412d-4975-a158-ba44f8f8c873
 | macOS | 12 Monterey or newer, **Apple Silicon (M1 or newer)** |
 | Editors | Premiere Pro, Final Cut Pro, DaVinci Resolve |
 | Formats | MP4, MOV, WAV, AIFF, M4A, MP3 out of the box; MXF, MTS, MKV after installing FFmpeg from Settings |
-| Windows | in testing, will arrive as a free update |
+| Windows | 10 or 11, 64-bit |
 
 ## Updates
 
@@ -66,8 +66,8 @@ The app updates itself (Settings → check for updates). You can also download a
 
 ## Feedback and bugs
 
-Open an [issue](https://github.com/Melnyk27/TakeSync/issues): macOS version, TakeSync version (bottom of Settings), cameras/recorders used, what happened.
+Use **Report a problem** in the app, or open an [issue](https://github.com/Melnyk27/TakeSync/issues): OS version, TakeSync version (bottom of Settings), cameras/recorders used, what happened.
 
 ## License
 
-Freeware, closed source. Use is governed by the EULA shown in the app and the [Terms](https://takesync.uk/terms.html). © 2026 TakeSync.
+Commercial software, closed source. Use is governed by the EULA shown in the app and the [Terms](https://takesync.uk/terms.html). © 2026 TakeSync.
